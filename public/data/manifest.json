@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "sourceFile": "pipeline/input/map.osm.xml",
+  "outputFile": "public/data/mapa.json",
+  "snapshotDate": "2026-12-31",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "copyrightUrl": "https://www.openstreetmap.org/copyright",
+  "crs": "EPSG:31982",
+  "origin": {
+    "epsg": 31982,
+    "e": 741822.77,
+    "n": 6945042.64
+  },
+  "counts": {
+    "roads": 355,
+    "buildings": 243,
+    "pois": 53
+  },
+  "limitations": [
+    "Current converter uses way elements and does not yet fully process multipolygon relations or turn-restriction relations.",
+    "Building heights without source tags may be estimated.",
+    "No real terrain elevation is included; current terrain remains provisional."
+  ]
+}

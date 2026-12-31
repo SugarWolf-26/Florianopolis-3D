@@ -1,0 +1,20 @@
+{
+  "project": "Floripa 3D",
+  "packageVersion": "master-foundation-1.0",
+  "created": "2026-12-31",
+  "includes": [
+    "previous playable prototype",
+    "OSM source XML",
+    "converted OSM JSON",
+    "master specification",
+    "architecture docs",
+    "roadmap",
+    "acceptance criteria",
+    "typed contracts",
+    "asset manifest"
+  ],
+  "preservesExternalWorkflow": true,
+  "visualReworkImplemented": false,
+  "terrainIsReal": false,
+  "finalCharacterAndVehicleAssetsIncluded": false
+}

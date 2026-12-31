@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "policy": "Only original or redistributable assets with recorded license and attribution may be added.",
+  "assets": [
+    {
+      "id": "student-character",
+      "path": "models/character/student.glb",
+      "type": "model",
+      "status": "pending",
+      "license": "pending",
+      "requiredAnimations": [
+        "Idle",
+        "Walk",
+        "Run",
+        "Turn",
+        "EnterVehicle",
+        "ExitVehicle",
+        "Drive"
+      ]
+    },
+    {
+      "id": "fiat-uno",
+      "path": "models/vehicles/fiat-uno.glb",
+      "type": "model",
+      "status": "pending",
+      "license": "pending",
+      "requirements": [
+        "detailed exterior",
+        "interior",
+        "wheel pivots",
+        "driver camera anchor"
+      ]
+    },
+    {
+      "id": "urban-building-kit",
+      "path": "models/environment/buildings/",
+      "type": "model-set",
+      "status": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "urban-props",
+      "path": "models/environment/props/",
+      "type": "model-set",
+      "status": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "vegetation-kit",
+      "path": "models/environment/trees/",
+      "type": "model-set",
+      "status": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "pbr-textures",
+      "path": "textures/",
+      "type": "texture-set",
+      "status": "pending",
+      "license": "pending"
+    },
+    {
+      "id": "game-audio",
+      "path": "audio/",
+      "type": "audio-set",
+      "status": "pending",
+      "license": "pending"
+    }
+  ]
+}

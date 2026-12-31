@@ -1,23 +1,44 @@
 # Floripa 3D
-Jogo original de direção no navegador, na Grande Florianópolis.
 
-- Instalar e rodar (Node 22): `npm install && npm run dev`
-- Testar: `npm test`
-- Gerar dados: pipeline ainda não escrito (etapa 2).
-- Publicar: GitHub → Settings → Pages → Source: "GitHub Actions". Cada envio à `main` publica.
+Jogo original de exploração urbana e direção ambientado na Grande Florianópolis.
 
-Os blocos derivados do OpenStreetMap são publicados sob ODbL.
+## Estado atual
+Este pacote é a **base mestre de arquitetura e especificação**. Ele preserva o protótipo funcional atual e os dados OSM já convertidos, adiciona contratos tipados e organiza os sistemas para a evolução modular. Ele **não significa que a renovação visual, animações, física Rapier, GPS ou tráfego já estejam concluídos**.
 
-## Dados geográficos da primeira área
-
-O projeto carrega `public/data/mapa.json`, gerado a partir de um extrato XML do OpenStreetMap. Para regenerar o arquivo com outro extrato:
+## Executar localmente
+Requer Node.js 22 ou compatível:
 
 ```bash
-python -m pip install pyproj
-python pipeline/converter_osm.py map.osm.xml
+npm install
+npm run dev
 ```
 
-Atribuição: © OpenStreetMap contributors — https://www.openstreetmap.org/copyright. Dados derivados sob ODbL-1.0. As alturas estimadas de edifícios e o relevo continuam provisórios; o terreno atual é fictício até a integração de um MDT.
+Verificação:
 
-## Protótipo jogável
-O protótipo inclui exploração a pé e condução arcade de um Fiat Uno estilizado. No computador, use WASD ou as setas; `E` entra/sai do carro e `C` troca a câmera. No celular, use os botões direcionais e os botões de ação na tela. A pé existem câmeras de primeira pessoa, terceira pessoa e superior; no carro, exterior, interior e superior. O carro ainda não segue a malha viária nem possui colisões completas. O relevo permanece fictício até a integração do MDT.
+```bash
+npm test
+npm run build
+```
+
+## Documentos obrigatórios
+- `docs/ESPECIFICACAO-MESTRE.md` — visão completa de interface, gameplay, mundo e sistemas.
+- `docs/ARQUITETURA.md` — separação dos módulos e fluxo de dependências.
+- `docs/ROADMAP.md` — ordem de implementação.
+- `docs/CRITERIOS-DE-ACEITE.md` — como provar que cada etapa funciona.
+- `docs/ASSETS-E-LICENCAS.md` — assets faltantes e regras de licença.
+- `CONTINUIDADE.md` — estado real e próximo passo.
+
+## Dados geográficos
+- Fonte: OpenStreetMap.
+- CRS: EPSG:31982.
+- JSON pronto para o protótipo: `public/data/mapa.json`.
+- XML original recebido: `pipeline/input/map.osm.xml`.
+- Gerar novamente: `python -m pip install pyproj && python pipeline/converter_osm.py pipeline/input/map.osm.xml --output public/data/mapa.json`.
+- Atribuição obrigatória: © OpenStreetMap contributors — https://www.openstreetmap.org/copyright.
+- Dados derivados são disponibilizados sob ODbL-1.0.
+
+## GitHub Pages
+O ZIP foi preparado para o workflow atual que extrai o ZIP e copia o conteúdo de `floripa-3d/` para a raiz. A pasta `.github/` foi intencionalmente omitida para **não sobrescrever o `publicar.yml` já configurado no seu repositório**.
+
+## Limitações atuais
+O terreno ainda é provisório; o protótipo ainda usa modelos simplificados para personagem e veículo; não há ainda animação esquelética completa, física de veículo baseada em Rapier, GPS roteável ou tráfego. Consulte o roadmap antes de considerar qualquer sistema concluído.
