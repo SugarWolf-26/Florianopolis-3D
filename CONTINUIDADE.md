@@ -25,3 +25,12 @@
 
 ## Licença e atribuição
 Dados derivados do OpenStreetMap: ODbL-1.0. Exibir `© OpenStreetMap contributors` e link para https://www.openstreetmap.org/copyright.
+
+## Protótipo jogável — personagem e Fiat Uno
+- Adicionado personagem estudante com moletom, calça, tênis e mochila.
+- Adicionado Fiat Uno estilizado, com rodas, vidros, painel, volante e bancos.
+- A pé: câmeras de primeira pessoa, terceira pessoa e superior.
+- No Uno: câmeras exterior, interior e superior.
+- Controles: WASD/setas no teclado; botões direcionais no celular; botão Entrar/Sair do Uno.
+- Física inicial arcade simplificada; ainda não segue as faixas nem respeita colisões/semáforos.
+- O terreno continua sendo explicitamente provisório; não representa o MDT real.

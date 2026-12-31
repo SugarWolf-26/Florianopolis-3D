@@ -18,3 +18,6 @@ python pipeline/converter_osm.py map.osm.xml
 ```
 
 Atribuição: © OpenStreetMap contributors — https://www.openstreetmap.org/copyright. Dados derivados sob ODbL-1.0. As alturas estimadas de edifícios e o relevo continuam provisórios; o terreno atual é fictício até a integração de um MDT.
+
+## Protótipo jogável
+O protótipo inclui exploração a pé e condução arcade de um Fiat Uno estilizado. No computador, use WASD ou as setas; `E` entra/sai do carro e `C` troca a câmera. No celular, use os botões direcionais e os botões de ação na tela. A pé existem câmeras de primeira pessoa, terceira pessoa e superior; no carro, exterior, interior e superior. O carro ainda não segue a malha viária nem possui colisões completas. O relevo permanece fictício até a integração do MDT.
