@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.tif
+*.tiff
+*.pbf
+.env
+pipeline/brutos/

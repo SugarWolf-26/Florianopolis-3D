@@ -1,0 +1,17 @@
+{
+ "epsg": 31982,
+ "origem": {
+  "lat": -27.597,
+  "lon": -48.55,
+  "e": 741822.77,
+  "n": 6945042.64
+ },
+ "tamanhoBloco": 256,
+ "passoAltura": 2,
+ "area": {
+  "latMin": -27.62,
+  "latMax": -27.56,
+  "lonMin": -48.57,
+  "lonMax": -48.5
+ }
+}
