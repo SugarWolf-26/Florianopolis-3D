@@ -23,4 +23,9 @@ jobs:
           rm -f -- *.zip
           if [ ! -f package.json ]; then echo "Projeto não encontrado: envie o zip"; exit 1; fi
           git add -A
-          if !
+                    if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Atualiza projeto Floripa 3D"
+            git push
+          fi
